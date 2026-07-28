@@ -1,2 +1,3 @@
 # FDE-open-source-
-FDE adalah aplikasi pengembangan multi board microcontroler  yang open source yang di jalankan atau di khususkan untuk android agar mempermudah pengembangan atau pembelajaran tanpa komputer atau laptop, hanya cukup bermodalkan hp dan FDE kalian bisa membangun project atau belajar board microcontroler atau iot dengan nyaman 
+
+FDE (Finix Dev Engine) adalah aplikasi pengembangan mikrokontroler multi-board yang bersifat open source dan dirancang khusus untuk Android. FDE memudahkan siapa pun untuk belajar, mengembangkan, dan membangun proyek mikrokontroler maupun IoT tanpa memerlukan komputer atau laptop. Cukup dengan sebuah smartphone Android dan FDE, pengguna dapat menulis, mengompilasi, dan mengelola proyek dengan lebih mudah kapan saja dan di mana saja.
